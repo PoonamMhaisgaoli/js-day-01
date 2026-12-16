@@ -1,4 +1,4 @@
-// write 5 javascript expression that gives surprising result because of type coercion,
+// write 5 javascript expression that gives surprising result because of type coercion.
 console.log("5" + 2);
 console.log("5" - 2);
 console.log("5" + "5");
